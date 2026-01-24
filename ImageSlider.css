@@ -1,0 +1,25 @@
+.slider-container {
+  position: relative;
+  width: 300px; /* Better width for book covers */
+  height: 450px; /* Better height for book covers (3:2 aspect ratio) */
+  overflow: hidden;
+  margin: auto;
+  border-radius: 8px; /* Optional: rounded corners for a polished look */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional: subtle shadow */
+}
+
+.slide-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; /* Hidden by default */
+  transition: opacity 1s ease-in-out; /* Fade transition */
+  object-fit: cover; /* Ensures uniform sizing while maintaining aspect ratio */
+  object-position: center; /* Centers the image within the container */
+}
+
+.slide-image.active {
+  opacity: 1; /* Visible when active */
+}

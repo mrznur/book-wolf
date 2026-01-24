@@ -2,6 +2,17 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 
 export const Navbar = () => {
+  const links = (
+    <>
+      <li>
+        <NavLink to="/" className="border-2 rounded-lg lg:px-4 text-lg lg:text-xl">Home</NavLink>
+      </li>
+      <li>
+        <NavLink className="border-0 rounded-lg lg:px-4 lg:py-4 text-lg lg:text-xl border-b-transparent" to="/listedBooks">Listed Books</NavLink>
+      </li>
+      <li></li>
+    </>
+  );
   return (
     <div className="navbar bg-base-100 shadow-sm">
       <div className="navbar-start">
@@ -27,55 +38,23 @@ export const Navbar = () => {
             tabIndex="-1"
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow justify-start"
           >
-            <li>
-              <a href="" className="text-xl ">
-                Home
-              </a>
-            </li>
-            <li>
-              <a href="" className="text-xl">
-                Listed Books
-              </a>
-            </li>
-            <li>
-              <a href="" className="text-xl">
-                Pages To Read
-              </a>
-            </li>
+            {links}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl lg:text-2xl font-bold font-stretch-extra-expanded">
+        <a href="/" className="btn btn-ghost md:text-xl lg:text-2xl font-bold font-stretch-extra-expanded lg:px-4 lg:py-6">
           Book Wolf
         </a>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1 gap-5 items-center">
-          <li>
-            <NavLink to="/" className="border-2 rounded-lg px-4 text-xl">
-              Home
-            </NavLink>
-          </li>
-          <li>
-            <NavLink to=""
-              className="border-0 rounded-lg px-6 py-4 text-xl border-b-transparent"
-            >
-              Listed Books
-            </NavLink>
-          </li>
-          <li>
-            <NavLink to=""
-              className="border-0 rounded-lg px-6 py-4 text-xl border-b-transparent"
-            >
-              Pages To Read
-            </NavLink>
-          </li>
+        <ul className="menu menu-horizontal px-1 gap-2 items-center">
+          {links}
         </ul>
       </div>
       <div className="navbar-end gap-5">
-        <a className="btn border-2 rounded-lg lg:px-6 lg:py-4 lg:text-lg bg-green-500">
+        <a className="btn border-2 rounded-lg lg:px-6 lg:py-6 lg:text-lg bg-green-500">
           Sign In
         </a>
-        <a className="btn border-2 rounded-lg lg:px-6 lg:py-4 lg:text-lg bg-blue-500">
+        <a className="btn border-2 rounded-lg lg:px-6 lg:py-6 lg:text-lg bg-blue-500">
           Sign Up
         </a>
       </div>

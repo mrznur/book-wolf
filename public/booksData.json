@@ -1,119 +1,803 @@
 [
   {
     "bookId": 1,
-    "bookName": "The Great Gatsby",
-    "author": "F. Scott Fitzgerald",
-    "image": "https://i.ibb.co.com/khHN7Pk/9780143454212.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 192,
-    "rating": 4.5,
-    "category": "Classic",
-    "tags": ["Fiction", "Romance"],
-    "publisher": "Scribner",
-    "yearOfPublishing": 1925
-  },
-  {
-    "bookId": 2,
     "bookName": "To Kill a Mockingbird",
     "author": "Harper Lee",
-    "image": "https://i.ibb.co.com/0cv102J/To-Kill-a-Mockingbird.webp",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 281,
-    "rating": 4.8,
-    "category": "Fiction",
-    "tags": ["Drama", "Social Justice"],
-    "publisher": "J.B. Lippincott & Co.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg?default=true",
+    "review": "A courtroom drama and coming-of-age story tackling justice, empathy, and moral courage.",
+    "totalPages": null,
+    "rating": 4.25,
+    "category": "Classic",
+    "tags": [
+      "Fiction",
+      "Literary",
+      "Social Justice"
+    ],
+    "publisher": null,
     "yearOfPublishing": 1960
   },
   {
-    "bookId": 3,
+    "bookId": 2,
     "bookName": "1984",
     "author": "George Orwell",
-    "image": "https://i.ibb.co.com/MprDyVt/51-BIA4rrae-L-AC-UF1000-1000-QL80.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 328,
-    "rating": 4.6,
+    "image": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg?default=true",
+    "review": "A dystopian novel about surveillance, control, and the fight for truth.",
+    "totalPages": null,
+    "rating": 4.14,
     "category": "Fiction",
-    "tags": ["Dystopian", "Political"],
-    "publisher": "Secker & Warburg",
+    "tags": [
+      "Dystopian",
+      "Political"
+    ],
+    "publisher": null,
     "yearOfPublishing": 1949
   },
   {
+    "bookId": 3,
+    "bookName": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "image": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg?default=true",
+    "review": "A witty classic about manners, class, and love in Regency England.",
+    "totalPages": null,
+    "rating": 4.24,
+    "category": "Classic",
+    "tags": [
+      "Romance",
+      "Satire"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1813
+  },
+  {
     "bookId": 4,
-    "bookName": "The Catcher in the Rye",
-    "author": "J.D. Salinger",
-    "image": "https://i.ibb.co.com/tYSWRfG/catcherrye-edited-1-800x.png",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 224,
-    "rating": 4.3,
-    "category": "Fiction",
-    "tags": ["Young Adult", "Identity"],
-    "publisher": "Little, Brown and Company",
-    "yearOfPublishing": 1951
+    "bookName": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg?default=true",
+    "review": "A Jazz Age tragedy exploring wealth, longing, and the illusion of the American Dream.",
+    "totalPages": null,
+    "rating": 3.89,
+    "category": "Classic",
+    "tags": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1925
   },
   {
     "bookId": 5,
-    "bookName": "Pride and Prejudice",
-    "author": "Jane Austen",
-    "image": "https://i.ibb.co.com/YdQDMpn/81me-ud-V63-L-AC-UF1000-1000-QL80.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 279,
-    "rating": 4.7,
+    "bookName": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "image": "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg?default=true",
+    "review": "A candid teen voice navigating identity, alienation, and growing up.",
+    "totalPages": null,
+    "rating": 3.80,
     "category": "Classic",
-    "tags": ["Romance", "Satire"],
-    "publisher": "T. Egerton, Whitehall",
-    "yearOfPublishing": 1813
+    "tags": [
+      "Coming-of-Age",
+      "Identity"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1951
   },
   {
     "bookId": 6,
     "bookName": "The Hobbit",
     "author": "J.R.R. Tolkien",
-    "image": "https://i.ibb.co.com/xS8YvxL/81m-CE-uclx-L-UF1000-1000-QL80.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 310,
-    "rating": 4.9,
+    "image": "https://covers.openlibrary.org/b/isbn/9780618968633-L.jpg?default=true",
+    "review": "A classic fantasy adventure that sets the stage for Middle-earth.",
+    "totalPages": null,
+    "rating": 4.25,
     "category": "Fantasy",
-    "tags": ["Adventure", "Epic"],
-    "publisher": "Allen & Unwin",
+    "tags": [
+      "Adventure",
+      "Epic"
+    ],
+    "publisher": null,
     "yearOfPublishing": 1937
   },
   {
     "bookId": 7,
     "bookName": "Harry Potter and the Sorcerer's Stone",
     "author": "J.K. Rowling",
-    "image": "https://i.ibb.co.com/989qMRW/42844155.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 309,
-    "rating": 4.8,
+    "image": "https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg?default=true",
+    "review": "A magical school story full of wonder, friendship, and mystery.",
+    "totalPages": null,
+    "rating": 4.44,
     "category": "Fantasy",
-    "tags": ["Magic", "Young Adult"],
-    "publisher": "Bloomsbury",
+    "tags": [
+      "Magic",
+      "Young Adult"
+    ],
+    "publisher": null,
     "yearOfPublishing": 1997
   },
   {
     "bookId": 8,
     "bookName": "The Alchemist",
     "author": "Paulo Coelho",
-    "image": "https://i.ibb.co.com/zS9jsdK/18144590.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 177,
-    "rating": 4.6,
+    "image": "https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg?default=true",
+    "review": "A philosophical journey about purpose, dreams, and listening to your heart.",
+    "totalPages": null,
+    "rating": 3.86,
     "category": "Fiction",
-    "tags": ["Philosophical", "Adventure"],
-    "publisher": "HarperCollins",
+    "tags": [
+      "Philosophical",
+      "Adventure"
+    ],
+    "publisher": null,
     "yearOfPublishing": 1988
   },
   {
     "bookId": 9,
     "bookName": "The Girl on the Train",
     "author": "Paula Hawkins",
-    "image": "https://i.ibb.co.com/P6hfCmJ/Whats-App-Image-2024-05-22-at-11-21-25-2e21ae46.jpg",
-    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
-    "totalPages": 316,
-    "rating": 4.2,
+    "image": "https://covers.openlibrary.org/b/isbn/9781594633669-L.jpg?default=true",
+    "review": "A psychological mystery built around unreliable narration and suspense.",
+    "totalPages": null,
+    "rating": 4.02,
     "category": "Mystery",
-    "tags": ["Suspense", "Psychological"],
-    "publisher": "Riverhead Books",
+    "tags": [
+      "Suspense",
+      "Psychological"
+    ],
+    "publisher": null,
     "yearOfPublishing": 2015
+  },
+  {
+    "bookId": 10,
+    "bookName": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "image": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg?default=true",
+    "review": "A sweeping, readable history of humanity’s evolution, society, and ideas.",
+    "totalPages": null,
+    "rating": 4.40,
+    "category": "History",
+    "tags": [
+      "Nonfiction",
+      "Anthropology"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2014
+  },
+  {
+    "bookId": 11,
+    "bookName": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "image": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg?default=true",
+    "review": "A famous introduction to cosmology, black holes, and the universe.",
+    "totalPages": null,
+    "rating": 4.20,
+    "category": "Science",
+    "tags": [
+      "Physics",
+      "Cosmology"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1988
+  },
+  {
+    "bookId": 12,
+    "bookName": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "image": "https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg?default=true",
+    "review": "A foundational popular-science book on evolution and gene-centered selection.",
+    "totalPages": null,
+    "rating": 4.10,
+    "category": "Science",
+    "tags": [
+      "Biology",
+      "Evolution"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1976
+  },
+  {
+    "bookId": 13,
+    "bookName": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "image": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg?default=true",
+    "review": "A landmark psychology book on how we think and why we make biased decisions.",
+    "totalPages": null,
+    "rating": 4.18,
+    "category": "Psychology",
+    "tags": [
+      "Behavior",
+      "Cognition"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2011
+  },
+  {
+    "bookId": 14,
+    "bookName": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "image": "https://covers.openlibrary.org/b/isbn/9780465050659-L.jpg?default=true",
+    "review": "A classic UX book about human-centered design and usability.",
+    "totalPages": null,
+    "rating": 4.30,
+    "category": "Education",
+    "tags": [
+      "Design",
+      "UX"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1988
+  },
+  {
+    "bookId": 15,
+    "bookName": "Educated",
+    "author": "Tara Westover",
+    "image": "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg?default=true",
+    "review": "A memoir about self-education, resilience, and transformation.",
+    "totalPages": null,
+    "rating": 4.47,
+    "category": "Memoir",
+    "tags": [
+      "Biography",
+      "Inspiration"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2018
+  },
+  {
+    "bookId": 16,
+    "bookName": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "image": "https://covers.openlibrary.org/b/isbn/9780553296983-L.jpg?default=true",
+    "review": "A powerful real-life diary from WWII that remains deeply human and moving.",
+    "totalPages": null,
+    "rating": 4.18,
+    "category": "Biography",
+    "tags": [
+      "History",
+      "Memoir"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1947
+  },
+  {
+    "bookId": 17,
+    "bookName": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "image": "https://covers.openlibrary.org/b/isbn/9780807014271-L.jpg?default=true",
+    "review": "A profound book about finding purpose and meaning through suffering and hope.",
+    "totalPages": null,
+    "rating": 4.36,
+    "category": "Psychology",
+    "tags": [
+      "Philosophy",
+      "Memoir"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1946
+  },
+  {
+    "bookId": 18,
+    "bookName": "The Art of War",
+    "author": "Sun Tzu",
+    "image": "https://covers.openlibrary.org/b/isbn/9781599869773-L.jpg?default=true",
+    "review": "A classic strategy text applied across leadership, conflict, and planning.",
+    "totalPages": null,
+    "rating": 4.00,
+    "category": "Education",
+    "tags": [
+      "Strategy",
+      "Leadership"
+    ],
+    "publisher": null,
+    "yearOfPublishing": -500
+  },
+  {
+    "bookId": 19,
+    "bookName": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "image": "https://covers.openlibrary.org/b/isbn/9780140441076-L.jpg?default=true",
+    "review": "A famous political treatise on power, leadership, and statecraft.",
+    "totalPages": null,
+    "rating": 3.80,
+    "category": "Politics",
+    "tags": [
+      "Philosophy",
+      "Political Theory"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1532
+  },
+  {
+    "bookId": 20,
+    "bookName": "Meditations",
+    "author": "Marcus Aurelius",
+    "image": "https://covers.openlibrary.org/b/isbn/9780812968255-L.jpg?default=true",
+    "review": "Stoic reflections on discipline, clarity, and living well.",
+    "totalPages": null,
+    "rating": 4.27,
+    "category": "Philosophy",
+    "tags": [
+      "Stoicism",
+      "Ethics"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 180
+  },
+  {
+    "bookId": 21,
+    "bookName": "The Lean Startup",
+    "author": "Eric Ries",
+    "image": "https://covers.openlibrary.org/b/isbn/9780307887893-L.jpg?default=true",
+    "review": "A practical framework for building products through rapid iteration and learning.",
+    "totalPages": null,
+    "rating": 4.07,
+    "category": "Business",
+    "tags": [
+      "Startup",
+      "Product"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2011
+  },
+  {
+    "bookId": 22,
+    "bookName": "Zero to One",
+    "author": "Peter Thiel",
+    "image": "https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg?default=true",
+    "review": "Startup lessons focused on building unique value and new markets.",
+    "totalPages": null,
+    "rating": 4.18,
+    "category": "Business",
+    "tags": [
+      "Startup",
+      "Innovation"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2014
+  },
+  {
+    "bookId": 23,
+    "bookName": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "image": "https://covers.openlibrary.org/b/isbn/9780060555665-L.jpg?default=true",
+    "review": "A foundational investing book about value, risk, and long-term thinking.",
+    "totalPages": null,
+    "rating": 4.24,
+    "category": "Finance",
+    "tags": [
+      "Investing",
+      "Value Investing"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1949
+  },
+  {
+    "bookId": 24,
+    "bookName": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "image": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg?default=true",
+    "review": "A personal-finance classic on assets, mindset, and financial literacy.",
+    "totalPages": null,
+    "rating": 4.07,
+    "category": "Finance",
+    "tags": [
+      "Money",
+      "Mindset"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1997
+  },
+  {
+    "bookId": 25,
+    "bookName": "Atomic Habits",
+    "author": "James Clear",
+    "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=true",
+    "review": "A practical guide to behavior change through small systems and habits.",
+    "totalPages": null,
+    "rating": 4.35,
+    "category": "Self-Help",
+    "tags": [
+      "Habits",
+      "Productivity"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2018
+  },
+  {
+    "bookId": 26,
+    "bookName": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "image": "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg?default=true",
+    "review": "A fast-paced mystery thriller mixing symbols, history, and puzzles.",
+    "totalPages": null,
+    "rating": 3.85,
+    "category": "Mystery",
+    "tags": [
+      "Suspense",
+      "Thriller"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2003
+  },
+  {
+    "bookId": 27,
+    "bookName": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "image": "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg?default=true",
+    "review": "A moving novel about friendship, guilt, and redemption.",
+    "totalPages": null,
+    "rating": 4.26,
+    "category": "Fiction",
+    "tags": [
+      "Drama",
+      "Literary"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2003
+  },
+  {
+    "bookId": 28,
+    "bookName": "The Book Thief",
+    "author": "Markus Zusak",
+    "image": "https://covers.openlibrary.org/b/isbn/9780375831003-L.jpg?default=true",
+    "review": "A WWII-era story told with a unique voice and unforgettable emotional impact.",
+    "totalPages": null,
+    "rating": 4.37,
+    "category": "Historical Fiction",
+    "tags": [
+      "War",
+      "Drama"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2005
+  },
+  {
+    "bookId": 29,
+    "bookName": "The Help",
+    "author": "Kathryn Stockett",
+    "image": "https://covers.openlibrary.org/b/isbn/9780399155345-L.jpg?default=true",
+    "review": "A novel about courage and social change in the segregated American South.",
+    "totalPages": null,
+    "rating": 4.45,
+    "category": "Fiction",
+    "tags": [
+      "Drama",
+      "Social Justice"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2009
+  },
+  {
+    "bookId": 30,
+    "bookName": "The Glass Castle",
+    "author": "Jeannette Walls",
+    "image": "https://covers.openlibrary.org/b/isbn/9780743247542-L.jpg?default=true",
+    "review": "A memoir of resilience and family complexity, written with clarity and heart.",
+    "totalPages": null,
+    "rating": 4.24,
+    "category": "Memoir",
+    "tags": [
+      "Biography",
+      "Inspiration"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2005
+  },
+  {
+    "bookId": 31,
+    "bookName": "The Giver",
+    "author": "Lois Lowry",
+    "image": "https://covers.openlibrary.org/b/isbn/9780385732550-L.jpg?default=true",
+    "review": "A short dystopian classic about memory, choice, and freedom.",
+    "totalPages": null,
+    "rating": 4.12,
+    "category": "Fiction",
+    "tags": [
+      "Dystopian",
+      "Young Adult"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1993
+  },
+  {
+    "bookId": 32,
+    "bookName": "The Lightning Thief",
+    "author": "Rick Riordan",
+    "image": "https://covers.openlibrary.org/b/isbn/9780786838653-L.jpg?default=true",
+    "review": "A modern myth adventure that makes ancient stories feel fresh and fun.",
+    "totalPages": null,
+    "rating": 4.23,
+    "category": "Fantasy",
+    "tags": [
+      "Adventure",
+      "Young Adult"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2005
+  },
+  {
+    "bookId": 33,
+    "bookName": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "image": "https://covers.openlibrary.org/b/isbn/9780307269751-L.jpg?default=true",
+    "review": "A gritty, investigative thriller with mystery and complex characters.",
+    "totalPages": null,
+    "rating": 4.11,
+    "category": "Mystery",
+    "tags": [
+      "Thriller",
+      "Crime"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2005
+  },
+  {
+    "bookId": 34,
+    "bookName": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "image": "https://covers.openlibrary.org/b/isbn/9780618574940-L.jpg?default=true",
+    "review": "Epic fantasy journey begins with fellowship, danger, and legendary worldbuilding.",
+    "totalPages": null,
+    "rating": 4.36,
+    "category": "Fantasy",
+    "tags": [
+      "Epic",
+      "Adventure"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1954
+  },
+  {
+    "bookId": 35,
+    "bookName": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "image": "https://covers.openlibrary.org/b/isbn/9780618574957-L.jpg?default=true",
+    "review": "The middle chapter of an epic struggle across lands, loyalties, and legends.",
+    "totalPages": null,
+    "rating": 4.42,
+    "category": "Fantasy",
+    "tags": [
+      "Epic",
+      "Adventure"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1954
+  },
+  {
+    "bookId": 36,
+    "bookName": "The Return of the King",
+    "author": "J.R.R. Tolkien",
+    "image": "https://covers.openlibrary.org/b/isbn/9780618574971-L.jpg?default=true",
+    "review": "The concluding epic of sacrifice, hope, and the fate of Middle-earth.",
+    "totalPages": null,
+    "rating": 4.53,
+    "category": "Fantasy",
+    "tags": [
+      "Epic",
+      "Adventure"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1955
+  },
+  {
+    "bookId": 37,
+    "bookName": "The Lion, the Witch and the Wardrobe",
+    "author": "C.S. Lewis",
+    "image": "https://covers.openlibrary.org/b/isbn/9780064409421-L.jpg?default=true",
+    "review": "A portal fantasy classic full of wonder, courage, and symbolism.",
+    "totalPages": null,
+    "rating": 4.19,
+    "category": "Fantasy",
+    "tags": [
+      "Adventure",
+      "Classic"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1950
+  },
+  {
+    "bookId": 38,
+    "bookName": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "image": "https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg?default=true",
+    "review": "A dark, intense classic exploring love, revenge, and obsession.",
+    "totalPages": null,
+    "rating": 3.85,
+    "category": "Classic",
+    "tags": [
+      "Literary",
+      "Gothic"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1847
+  },
+  {
+    "bookId": 39,
+    "bookName": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "image": "https://covers.openlibrary.org/b/isbn/9780142437179-L.jpg?default=true",
+    "review": "A classic American journey mixing humor, critique, and moral questions.",
+    "totalPages": null,
+    "rating": 3.82,
+    "category": "Classic",
+    "tags": [
+      "Adventure",
+      "Literary"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1884
+  },
+  {
+    "bookId": 40,
+    "bookName": "The Story of My Life",
+    "author": "Helen Keller",
+    "image": "https://covers.openlibrary.org/b/isbn/9780451532169-L.jpg?default=true",
+    "review": "An inspiring autobiography about communication, learning, and perseverance.",
+    "totalPages": null,
+    "rating": 4.08,
+    "category": "Biography",
+    "tags": [
+      "Memoir",
+      "Inspiration"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1903
+  },
+  {
+    "bookId": 41,
+    "bookName": "The Road",
+    "author": "Cormac McCarthy",
+    "image": "https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg?default=true",
+    "review": "A bleak yet tender post-apocalyptic journey centered on survival and love.",
+    "totalPages": null,
+    "rating": 3.97,
+    "category": "Fiction",
+    "tags": [
+      "Dystopian",
+      "Drama"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2006
+  },
+  {
+    "bookId": 42,
+    "bookName": "The Martian",
+    "author": "Andy Weir",
+    "image": "https://covers.openlibrary.org/b/isbn/9780804139021-L.jpg?default=true",
+    "review": "A science-driven survival story with humor and problem-solving.",
+    "totalPages": null,
+    "rating": 4.40,
+    "category": "Science Fiction",
+    "tags": [
+      "Space",
+      "Survival"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2011
+  },
+  {
+    "bookId": 43,
+    "bookName": "Dune",
+    "author": "Frank Herbert",
+    "image": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg?default=true",
+    "review": "A legendary sci-fi epic about power, ecology, and destiny.",
+    "totalPages": null,
+    "rating": 4.25,
+    "category": "Science Fiction",
+    "tags": [
+      "Epic",
+      "Politics"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1965
+  },
+  {
+    "bookId": 44,
+    "bookName": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "image": "https://covers.openlibrary.org/b/isbn/9781451673319-L.jpg?default=true",
+    "review": "A classic dystopian novel about censorship and the value of ideas.",
+    "totalPages": null,
+    "rating": 3.98,
+    "category": "Fiction",
+    "tags": [
+      "Dystopian",
+      "Classic"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1953
+  },
+  {
+    "bookId": 45,
+    "bookName": "Brave New World",
+    "author": "Aldous Huxley",
+    "image": "https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg?default=true",
+    "review": "A dystopian classic about comfort, control, and engineered society.",
+    "totalPages": null,
+    "rating": 3.99,
+    "category": "Fiction",
+    "tags": [
+      "Dystopian",
+      "Classic"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1932
+  },
+  {
+    "bookId": 46,
+    "bookName": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "image": "https://covers.openlibrary.org/b/isbn/9781400052189-L.jpg?default=true",
+    "review": "A gripping science story about ethics, medicine, and one family's legacy.",
+    "totalPages": null,
+    "rating": 4.10,
+    "category": "Science",
+    "tags": [
+      "Medicine",
+      "Biography"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2010
+  },
+  {
+    "bookId": 47,
+    "bookName": "The Gene: An Intimate History",
+    "author": "Siddhartha Mukherjee",
+    "image": "https://covers.openlibrary.org/b/isbn/9781476733524-L.jpg?default=true",
+    "review": "A narrative history of genetics blending biography, science, and ethics.",
+    "totalPages": null,
+    "rating": 4.20,
+    "category": "Science",
+    "tags": [
+      "Biology",
+      "Genetics"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 2016
+  },
+  {
+    "bookId": 48,
+    "bookName": "Cosmos",
+    "author": "Carl Sagan",
+    "image": "https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg?default=true",
+    "review": "A beloved science classic that inspires curiosity about the universe.",
+    "totalPages": null,
+    "rating": 4.35,
+    "category": "Science",
+    "tags": [
+      "Astronomy",
+      "Cosmology"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1980
+  },
+  {
+    "bookId": 49,
+    "bookName": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "image": "https://covers.openlibrary.org/b/isbn/9780393317558-L.jpg?default=true",
+    "review": "A big-picture history about geography, power, and societal development.",
+    "totalPages": null,
+    "rating": 4.02,
+    "category": "History",
+    "tags": [
+      "Anthropology",
+      "Nonfiction"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1997
+  },
+  {
+    "bookId": 50,
+    "bookName": "The Elements of Style",
+    "author": "William Strunk Jr. & E. B. White",
+    "image": "https://covers.openlibrary.org/b/isbn/9780205309023-L.jpg?default=true",
+    "review": "A concise, classic guide to clear writing and style.",
+    "totalPages": null,
+    "rating": 4.15,
+    "category": "Education",
+    "tags": [
+      "Writing",
+      "Reference"
+    ],
+    "publisher": null,
+    "yearOfPublishing": 1959
   }
 ]
