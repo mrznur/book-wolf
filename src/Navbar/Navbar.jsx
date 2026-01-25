@@ -41,7 +41,7 @@ export const Navbar = () => {
             {links}
           </ul>
         </div>
-        <a href="/" className="btn btn-ghost md:text-xl lg:text-2xl font-bold font-stretch-extra-expanded lg:px-4 lg:py-6">
+        <a href="/" className="btn btn-ghost text-xl lg:text-2xl font-bold font-stretch-extra-expanded lg:px-4 lg:py-6">
           Book Wolf
         </a>
       </div>

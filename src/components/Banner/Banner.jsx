@@ -14,7 +14,7 @@ const Banner = () => {
             <br /> your bookshelf{" "}
           </h1>
 
-          <button className="my-7 btn border-2 rounded-lg lg:px-6 lg:py-8 text-xl lg:text-2xl bg-green-500 hover:bg-emerald-950">
+          <button className="my-7 btn border-2 rounded-lg px-4 py-6 lg:px-6 lg:py-8 text-2xl lg:text-2xl bg-green-500 hover:bg-emerald-950">
             View The List
           </button>
         </div>
