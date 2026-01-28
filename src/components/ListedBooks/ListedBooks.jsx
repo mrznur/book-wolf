@@ -7,7 +7,9 @@ import Book from "../Book/Book";
 
 const ListedBooks = () => {
   const [readList, setReadList] = useState([]);
+  const [sort, setSort] = useState("");
   const allBooks = useLoaderData();
+
   useEffect(() => {
     const storedReadList = getStoredReadList();
     const storedReadListInt = storedReadList.map((id) => parseInt(id));
@@ -15,31 +17,48 @@ const ListedBooks = () => {
       storedReadListInt.includes(book.bookId),
     );
     setReadList(readBookList);
-  }, []);
+  }, [allBooks]);
+  const handleSort = (sortType) => {
+    setSort(sortType);
+
+    if (sortType === "No of Pages") {
+      const sortedReadList = [...readList].sort(
+        (a, b) => a.totalPages - b.totalPages,
+      );
+      setReadList(sortedReadList);
+    } else if (sortType === "Ratings") {
+      const sortedReadList = [...readList].sort((a, b) => b.rating - a.rating);
+      setReadList(sortedReadList);
+    }
+  };
   return (
     <div>
       <h3 className="text-2xl mx-2 my-2">Listed Books</h3>
 
       <div className="dropdown my-2">
         <div tabIndex={0} role="button" className="btn m-1 text-xl my-2">
-          Sort By
+          {sort ? `Sort by: ${sort}` : "Sort By"}
         </div>
         <ul
           tabIndex="-1"
           className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
         >
-          <li>
-            <a>Item 1</a>
+          <li onClick={() => handleSort("Ratings")}>
+            <a>Ratings</a>
           </li>
-          <li>
-            <a>Item 2</a>
+          <li onClick={() => handleSort("No of Pages")}>
+            <a>No of Pages</a>
           </li>
         </ul>
       </div>
       <Tabs>
         <TabList>
-          <Tab><p className="lg:text-xl font-semibold">Read List</p></Tab>
-          <Tab><p className="lg:text-xl font-semibold">Wish List</p></Tab>
+          <Tab>
+            <p className="lg:text-xl font-semibold">Read List</p>
+          </Tab>
+          <Tab>
+            <p className="lg:text-xl font-semibold">Wish List</p>
+          </Tab>
         </TabList>
 
         <TabPanel className="text-2xl">
@@ -47,7 +66,10 @@ const ListedBooks = () => {
             Books I read
             <hr className="lg:mr-279 text-gray-500 my-2" />
             {readList.map((book) => (
-              <Book key={book.bookId} book={book}></Book>
+              <Book key={book.bookId} book={book}>
+                <hr />
+                
+              </Book>
             ))}
           </h2>
         </TabPanel>

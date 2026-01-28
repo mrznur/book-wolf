@@ -2,7 +2,16 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 const Book = ({ book }) => {
-  const { bookId, image, bookName, author, category, tags = [], rating } = book;
+  const {
+    totalPages,
+    bookId,
+    image,
+    bookName,
+    author,
+    category,
+    tags = [],
+    rating,
+  } = book;
   return (
     <Link to={`/books/${bookId}`}>
       <div className="mx-auto card bg-base-100 w-full h-full max-w-sm md:max-w-md shadow-xl hover:bg-gray-700">

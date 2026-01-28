@@ -5,7 +5,7 @@
     "author": "Harper Lee",
     "image": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg?default=true",
     "review": "A courtroom drama and coming-of-age story tackling justice, empathy, and moral courage.",
-    "totalPages": null,
+    "totalPages": 178,
     "rating": 4.25,
     "category": "Classic",
     "tags": [
@@ -13,7 +13,7 @@
       "Literary",
       "Social Justice"
     ],
-    "publisher": null,
+    "publisher": 246,
     "yearOfPublishing": 1960
   },
   {
@@ -22,14 +22,14 @@
     "author": "George Orwell",
     "image": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg?default=true",
     "review": "A dystopian novel about surveillance, control, and the fight for truth.",
-    "totalPages": null,
+    "totalPages": 177,
     "rating": 4.14,
     "category": "Fiction",
     "tags": [
       "Dystopian",
       "Political"
     ],
-    "publisher": null,
+    "publisher": 349,
     "yearOfPublishing": 1949
   },
   {
@@ -38,14 +38,14 @@
     "author": "Jane Austen",
     "image": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg?default=true",
     "review": "A witty classic about manners, class, and love in Regency England.",
-    "totalPages": null,
+    "totalPages": 331,
     "rating": 4.24,
     "category": "Classic",
     "tags": [
       "Romance",
       "Satire"
     ],
-    "publisher": null,
+    "publisher": 165,
     "yearOfPublishing": 1813
   },
   {
@@ -54,14 +54,14 @@
     "author": "F. Scott Fitzgerald",
     "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg?default=true",
     "review": "A Jazz Age tragedy exploring wealth, longing, and the illusion of the American Dream.",
-    "totalPages": null,
+    "totalPages": 388,
     "rating": 3.89,
     "category": "Classic",
     "tags": [
       "Fiction",
       "Literary"
     ],
-    "publisher": null,
+    "publisher": 431,
     "yearOfPublishing": 1925
   },
   {
@@ -70,14 +70,14 @@
     "author": "J.D. Salinger",
     "image": "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg?default=true",
     "review": "A candid teen voice navigating identity, alienation, and growing up.",
-    "totalPages": null,
-    "rating": 3.80,
+    "totalPages": 252,
+    "rating": 3.8,
     "category": "Classic",
     "tags": [
       "Coming-of-Age",
       "Identity"
     ],
-    "publisher": null,
+    "publisher": "N/a",
     "yearOfPublishing": 1951
   },
   {
@@ -86,14 +86,14 @@
     "author": "J.R.R. Tolkien",
     "image": "https://covers.openlibrary.org/b/isbn/9780618968633-L.jpg?default=true",
     "review": "A classic fantasy adventure that sets the stage for Middle-earth.",
-    "totalPages": null,
+    "totalPages": 322,
     "rating": 4.25,
     "category": "Fantasy",
     "tags": [
       "Adventure",
       "Epic"
     ],
-    "publisher": null,
+    "publisher": 166,
     "yearOfPublishing": 1937
   },
   {
@@ -102,7 +102,7 @@
     "author": "J.K. Rowling",
     "image": "https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg?default=true",
     "review": "A magical school story full of wonder, friendship, and mystery.",
-    "totalPages": null,
+    "totalPages": 544,
     "rating": 4.44,
     "category": "Fantasy",
     "tags": [
@@ -118,7 +118,7 @@
     "author": "Paulo Coelho",
     "image": "https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg?default=true",
     "review": "A philosophical journey about purpose, dreams, and listening to your heart.",
-    "totalPages": null,
+    "totalPages": 208,
     "rating": 3.86,
     "category": "Fiction",
     "tags": [
@@ -134,7 +134,7 @@
     "author": "Paula Hawkins",
     "image": "https://covers.openlibrary.org/b/isbn/9781594633669-L.jpg?default=true",
     "review": "A psychological mystery built around unreliable narration and suspense.",
-    "totalPages": null,
+    "totalPages": 336,
     "rating": 4.02,
     "category": "Mystery",
     "tags": [
@@ -150,8 +150,8 @@
     "author": "Yuval Noah Harari",
     "image": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg?default=true",
     "review": "A sweeping, readable history of humanity’s evolution, society, and ideas.",
-    "totalPages": null,
-    "rating": 4.40,
+    "totalPages": 498,
+    "rating": 4.4,
     "category": "History",
     "tags": [
       "Nonfiction",
@@ -166,8 +166,8 @@
     "author": "Stephen Hawking",
     "image": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg?default=true",
     "review": "A famous introduction to cosmology, black holes, and the universe.",
-    "totalPages": null,
-    "rating": 4.20,
+    "totalPages": 212,
+    "rating": 4.2,
     "category": "Science",
     "tags": [
       "Physics",
@@ -182,8 +182,8 @@
     "author": "Richard Dawkins",
     "image": "https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg?default=true",
     "review": "A foundational popular-science book on evolution and gene-centered selection.",
-    "totalPages": null,
-    "rating": 4.10,
+    "totalPages": 360,
+    "rating": 4.1,
     "category": "Science",
     "tags": [
       "Biology",
@@ -198,7 +198,7 @@
     "author": "Daniel Kahneman",
     "image": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg?default=true",
     "review": "A landmark psychology book on how we think and why we make biased decisions.",
-    "totalPages": null,
+    "totalPages": 512,
     "rating": 4.18,
     "category": "Psychology",
     "tags": [
@@ -214,8 +214,8 @@
     "author": "Don Norman",
     "image": "https://covers.openlibrary.org/b/isbn/9780465050659-L.jpg?default=true",
     "review": "A classic UX book about human-centered design and usability.",
-    "totalPages": null,
-    "rating": 4.30,
+    "totalPages": 368,
+    "rating": 4.3,
     "category": "Education",
     "tags": [
       "Design",
@@ -230,7 +230,7 @@
     "author": "Tara Westover",
     "image": "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg?default=true",
     "review": "A memoir about self-education, resilience, and transformation.",
-    "totalPages": null,
+    "totalPages": 352,
     "rating": 4.47,
     "category": "Memoir",
     "tags": [
@@ -246,7 +246,7 @@
     "author": "Anne Frank",
     "image": "https://covers.openlibrary.org/b/isbn/9780553296983-L.jpg?default=true",
     "review": "A powerful real-life diary from WWII that remains deeply human and moving.",
-    "totalPages": null,
+    "totalPages": 283,
     "rating": 4.18,
     "category": "Biography",
     "tags": [
@@ -262,7 +262,7 @@
     "author": "Viktor E. Frankl",
     "image": "https://covers.openlibrary.org/b/isbn/9780807014271-L.jpg?default=true",
     "review": "A profound book about finding purpose and meaning through suffering and hope.",
-    "totalPages": null,
+    "totalPages": 200,
     "rating": 4.36,
     "category": "Psychology",
     "tags": [
@@ -278,8 +278,8 @@
     "author": "Sun Tzu",
     "image": "https://covers.openlibrary.org/b/isbn/9781599869773-L.jpg?default=true",
     "review": "A classic strategy text applied across leadership, conflict, and planning.",
-    "totalPages": null,
-    "rating": 4.00,
+    "totalPages": 273,
+    "rating": 4.0,
     "category": "Education",
     "tags": [
       "Strategy",
@@ -294,8 +294,8 @@
     "author": "Niccolò Machiavelli",
     "image": "https://covers.openlibrary.org/b/isbn/9780140441076-L.jpg?default=true",
     "review": "A famous political treatise on power, leadership, and statecraft.",
-    "totalPages": null,
-    "rating": 3.80,
+    "totalPages": 160,
+    "rating": 3.8,
     "category": "Politics",
     "tags": [
       "Philosophy",
@@ -310,7 +310,7 @@
     "author": "Marcus Aurelius",
     "image": "https://covers.openlibrary.org/b/isbn/9780812968255-L.jpg?default=true",
     "review": "Stoic reflections on discipline, clarity, and living well.",
-    "totalPages": null,
+    "totalPages": 304,
     "rating": 4.27,
     "category": "Philosophy",
     "tags": [
@@ -326,7 +326,7 @@
     "author": "Eric Ries",
     "image": "https://covers.openlibrary.org/b/isbn/9780307887893-L.jpg?default=true",
     "review": "A practical framework for building products through rapid iteration and learning.",
-    "totalPages": null,
+    "totalPages": 336,
     "rating": 4.07,
     "category": "Business",
     "tags": [
@@ -342,7 +342,7 @@
     "author": "Peter Thiel",
     "image": "https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg?default=true",
     "review": "Startup lessons focused on building unique value and new markets.",
-    "totalPages": null,
+    "totalPages": 224,
     "rating": 4.18,
     "category": "Business",
     "tags": [
@@ -358,7 +358,7 @@
     "author": "Benjamin Graham",
     "image": "https://covers.openlibrary.org/b/isbn/9780060555665-L.jpg?default=true",
     "review": "A foundational investing book about value, risk, and long-term thinking.",
-    "totalPages": null,
+    "totalPages": 640,
     "rating": 4.24,
     "category": "Finance",
     "tags": [
@@ -374,7 +374,7 @@
     "author": "Robert T. Kiyosaki",
     "image": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg?default=true",
     "review": "A personal-finance classic on assets, mindset, and financial literacy.",
-    "totalPages": null,
+    "totalPages": 336,
     "rating": 4.07,
     "category": "Finance",
     "tags": [
@@ -390,7 +390,7 @@
     "author": "James Clear",
     "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=true",
     "review": "A practical guide to behavior change through small systems and habits.",
-    "totalPages": null,
+    "totalPages": 320,
     "rating": 4.35,
     "category": "Self-Help",
     "tags": [
@@ -406,7 +406,7 @@
     "author": "Dan Brown",
     "image": "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg?default=true",
     "review": "A fast-paced mystery thriller mixing symbols, history, and puzzles.",
-    "totalPages": null,
+    "totalPages": 489,
     "rating": 3.85,
     "category": "Mystery",
     "tags": [
@@ -422,7 +422,7 @@
     "author": "Khaled Hosseini",
     "image": "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg?default=true",
     "review": "A moving novel about friendship, guilt, and redemption.",
-    "totalPages": null,
+    "totalPages": 371,
     "rating": 4.26,
     "category": "Fiction",
     "tags": [
@@ -438,7 +438,7 @@
     "author": "Markus Zusak",
     "image": "https://covers.openlibrary.org/b/isbn/9780375831003-L.jpg?default=true",
     "review": "A WWII-era story told with a unique voice and unforgettable emotional impact.",
-    "totalPages": null,
+    "totalPages": 552,
     "rating": 4.37,
     "category": "Historical Fiction",
     "tags": [
@@ -454,7 +454,7 @@
     "author": "Kathryn Stockett",
     "image": "https://covers.openlibrary.org/b/isbn/9780399155345-L.jpg?default=true",
     "review": "A novel about courage and social change in the segregated American South.",
-    "totalPages": null,
+    "totalPages": 544,
     "rating": 4.45,
     "category": "Fiction",
     "tags": [
@@ -470,7 +470,7 @@
     "author": "Jeannette Walls",
     "image": "https://covers.openlibrary.org/b/isbn/9780743247542-L.jpg?default=true",
     "review": "A memoir of resilience and family complexity, written with clarity and heart.",
-    "totalPages": null,
+    "totalPages": 288,
     "rating": 4.24,
     "category": "Memoir",
     "tags": [
@@ -486,7 +486,7 @@
     "author": "Lois Lowry",
     "image": "https://covers.openlibrary.org/b/isbn/9780385732550-L.jpg?default=true",
     "review": "A short dystopian classic about memory, choice, and freedom.",
-    "totalPages": null,
+    "totalPages": 240,
     "rating": 4.12,
     "category": "Fiction",
     "tags": [
@@ -502,7 +502,7 @@
     "author": "Rick Riordan",
     "image": "https://covers.openlibrary.org/b/isbn/9780786838653-L.jpg?default=true",
     "review": "A modern myth adventure that makes ancient stories feel fresh and fun.",
-    "totalPages": null,
+    "totalPages": 384,
     "rating": 4.23,
     "category": "Fantasy",
     "tags": [
@@ -518,7 +518,7 @@
     "author": "Stieg Larsson",
     "image": "https://covers.openlibrary.org/b/isbn/9780307269751-L.jpg?default=true",
     "review": "A gritty, investigative thriller with mystery and complex characters.",
-    "totalPages": null,
+    "totalPages": 672,
     "rating": 4.11,
     "category": "Mystery",
     "tags": [
@@ -534,7 +534,7 @@
     "author": "J.R.R. Tolkien",
     "image": "https://covers.openlibrary.org/b/isbn/9780618574940-L.jpg?default=true",
     "review": "Epic fantasy journey begins with fellowship, danger, and legendary worldbuilding.",
-    "totalPages": null,
+    "totalPages": 432,
     "rating": 4.36,
     "category": "Fantasy",
     "tags": [
@@ -550,7 +550,7 @@
     "author": "J.R.R. Tolkien",
     "image": "https://covers.openlibrary.org/b/isbn/9780618574957-L.jpg?default=true",
     "review": "The middle chapter of an epic struggle across lands, loyalties, and legends.",
-    "totalPages": null,
+    "totalPages": 352,
     "rating": 4.42,
     "category": "Fantasy",
     "tags": [
@@ -566,7 +566,7 @@
     "author": "J.R.R. Tolkien",
     "image": "https://covers.openlibrary.org/b/isbn/9780618574971-L.jpg?default=true",
     "review": "The concluding epic of sacrifice, hope, and the fate of Middle-earth.",
-    "totalPages": null,
+    "totalPages": 416,
     "rating": 4.53,
     "category": "Fantasy",
     "tags": [
@@ -582,7 +582,7 @@
     "author": "C.S. Lewis",
     "image": "https://covers.openlibrary.org/b/isbn/9780064409421-L.jpg?default=true",
     "review": "A portal fantasy classic full of wonder, courage, and symbolism.",
-    "totalPages": null,
+    "totalPages": 208,
     "rating": 4.19,
     "category": "Fantasy",
     "tags": [
@@ -598,7 +598,7 @@
     "author": "Emily Brontë",
     "image": "https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg?default=true",
     "review": "A dark, intense classic exploring love, revenge, and obsession.",
-    "totalPages": null,
+    "totalPages": 416,
     "rating": 3.85,
     "category": "Classic",
     "tags": [
@@ -614,7 +614,7 @@
     "author": "Mark Twain",
     "image": "https://covers.openlibrary.org/b/isbn/9780142437179-L.jpg?default=true",
     "review": "A classic American journey mixing humor, critique, and moral questions.",
-    "totalPages": null,
+    "totalPages": 366,
     "rating": 3.82,
     "category": "Classic",
     "tags": [
@@ -630,7 +630,7 @@
     "author": "Helen Keller",
     "image": "https://covers.openlibrary.org/b/isbn/9780451532169-L.jpg?default=true",
     "review": "An inspiring autobiography about communication, learning, and perseverance.",
-    "totalPages": null,
+    "totalPages": 240,
     "rating": 4.08,
     "category": "Biography",
     "tags": [
@@ -646,7 +646,7 @@
     "author": "Cormac McCarthy",
     "image": "https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg?default=true",
     "review": "A bleak yet tender post-apocalyptic journey centered on survival and love.",
-    "totalPages": null,
+    "totalPages": 287,
     "rating": 3.97,
     "category": "Fiction",
     "tags": [
@@ -662,8 +662,8 @@
     "author": "Andy Weir",
     "image": "https://covers.openlibrary.org/b/isbn/9780804139021-L.jpg?default=true",
     "review": "A science-driven survival story with humor and problem-solving.",
-    "totalPages": null,
-    "rating": 4.40,
+    "totalPages": 387,
+    "rating": 4.4,
     "category": "Science Fiction",
     "tags": [
       "Space",
@@ -678,7 +678,7 @@
     "author": "Frank Herbert",
     "image": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg?default=true",
     "review": "A legendary sci-fi epic about power, ecology, and destiny.",
-    "totalPages": null,
+    "totalPages": 688,
     "rating": 4.25,
     "category": "Science Fiction",
     "tags": [
@@ -694,7 +694,7 @@
     "author": "Ray Bradbury",
     "image": "https://covers.openlibrary.org/b/isbn/9781451673319-L.jpg?default=true",
     "review": "A classic dystopian novel about censorship and the value of ideas.",
-    "totalPages": null,
+    "totalPages": 249,
     "rating": 3.98,
     "category": "Fiction",
     "tags": [
@@ -710,7 +710,7 @@
     "author": "Aldous Huxley",
     "image": "https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg?default=true",
     "review": "A dystopian classic about comfort, control, and engineered society.",
-    "totalPages": null,
+    "totalPages": 311,
     "rating": 3.99,
     "category": "Fiction",
     "tags": [
@@ -726,8 +726,8 @@
     "author": "Rebecca Skloot",
     "image": "https://covers.openlibrary.org/b/isbn/9781400052189-L.jpg?default=true",
     "review": "A gripping science story about ethics, medicine, and one family's legacy.",
-    "totalPages": null,
-    "rating": 4.10,
+    "totalPages": 381,
+    "rating": 4.1,
     "category": "Science",
     "tags": [
       "Medicine",
@@ -742,8 +742,8 @@
     "author": "Siddhartha Mukherjee",
     "image": "https://covers.openlibrary.org/b/isbn/9781476733524-L.jpg?default=true",
     "review": "A narrative history of genetics blending biography, science, and ethics.",
-    "totalPages": null,
-    "rating": 4.20,
+    "totalPages": 592,
+    "rating": 4.2,
     "category": "Science",
     "tags": [
       "Biology",
@@ -758,7 +758,7 @@
     "author": "Carl Sagan",
     "image": "https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg?default=true",
     "review": "A beloved science classic that inspires curiosity about the universe.",
-    "totalPages": null,
+    "totalPages": 384,
     "rating": 4.35,
     "category": "Science",
     "tags": [
@@ -774,7 +774,7 @@
     "author": "Jared Diamond",
     "image": "https://covers.openlibrary.org/b/isbn/9780393317558-L.jpg?default=true",
     "review": "A big-picture history about geography, power, and societal development.",
-    "totalPages": null,
+    "totalPages": 528,
     "rating": 4.02,
     "category": "History",
     "tags": [
@@ -790,7 +790,7 @@
     "author": "William Strunk Jr. & E. B. White",
     "image": "https://covers.openlibrary.org/b/isbn/9780205309023-L.jpg?default=true",
     "review": "A concise, classic guide to clear writing and style.",
-    "totalPages": null,
+    "totalPages": 105,
     "rating": 4.15,
     "category": "Education",
     "tags": [
